@@ -1,4 +1,4 @@
-# VN-AV-DF-Capstone
+# VN-AV-DF-Capstone - Đồ án tốt nghiệp
 
 Benchmark và detector **lip-sync deepfake trong video tiếng Việt**: người nói thật, sáu ô kết hợp hình / tiếng, generator và giọng AI chưa thấy chỉ xuất hiện ở test. Từ 27/10/2026 repo chính dùng code **v003** thống nhất của nhóm; code trước đó nằm ở tag `pre-v003`.
 
